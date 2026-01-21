@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Page</title>
+    <link rel="stylesheet" href="css/register.css">
+</head>
+<body>
+    
+    <form action="">
+
+        <legend><marquee behavior="alternate" direction="">Create an Account</marquee></legend>
+
+        <label for="fname">First Name :</label>
+        <input type="text" placeholder="Jina la Kwanza" id="fname"  required>
+<br><br>
+        <label for="sname">Surname :</label>
+        <input type="text" placeholder="Jina la baba" id="sname"  required>
+<br><br>
+
+        <label for="email">Email Address :</label>
+        <input type="email" placeholder="e.g omondi@gmail.com" id="email"  required>
+<br><br>
+
+        <label for="passw">Password :</label>
+        <input type="password" placeholder="Leta password" id="passw"  required>
+<br><br>
+        <label for="bday">Year of Birth :</label>
+        <input type="date" id="bday" required> 
+<br><br>
+        <label for="dati">Date and Time :</label>
+        <input type="datetime-local" id="dati" required>
+<br><br>
+        <label for="height">Height(cm) :</label>
+        <input type="number" id="height" required>
+<br><br>
+        <label for="CV">Upload CV/Resume </label>
+        <input type="file" id="CV">
+<br><br>
+        <label for="nation">Select Nationality :</label>
+        <!--Drpdown form-->
+        <select name="" id="">
+
+            <option value="" disabled> --Choose One-- </option>
+            <option value="">Kenyan</option>
+            <option value="">Nigerian</option>
+            <option value="">Ghanian</option>
+            <option value="">Tanzanian</option>
+            <option value="">Somali</option>
+            
+        </select>
+<br><br>
+        <!--Radio Button-->
+        <label>Choose your favorite Football Team :</label> <br>
+        <input type="radio" id="arsenal" name="team">
+        <label for="arsenal">Arsenal</label> <br>
+
+        <input type="radio" id="chelsea" name="team">
+        <label for="chelsea">Chelsea</label> <br>
+
+        <input type="radio" id="liverpool" name="team">
+        <label for="liverpool">Liverpool</label>
+<br><br>
+        <!--Checkbox-->
+        <label>Choose your favourite meal(s)</label><br>
+        <input type="checkbox" id="chapati" name="chapati">
+        <label for="chapati">Chapati</label> <br>
+
+        <input type="checkbox" id="shawarma" name="shawarma">
+        <label for="shawarma">Shawarma</label> <br>
+
+        <input type="checkbox" id="ugali" name="ugali">
+        <label for="ugali">Ugali</label> <br>
+<br><br>
+        <label for="message">Describe Yourself : </label> <br>
+        <textarea name="" id="message" cols="85" rows="5"></textarea>
+
+<br><br>
+        <button type="submit">Register</button>
+
+    </form>
+    
+</body>
+</html>
